@@ -36,15 +36,15 @@ A remote-controlled **mini sumo robot** (100 × 100 mm, 500 g class) built from 
   <img src="docs/images/pcb.jpg" width="70%" alt="Main board render">
 </p>
 
-The board is 78.6 × 29.5 × 1.6 mm, two layers, all through-hole so it can be soldered by hand. ERC passes with zero errors and every net is routed. Run the Fusion DRC against your fab's rules before ordering.
+The board is 78.6 × 29.5 × 1.6 mm, two layers, all through-hole so it can be soldered by hand. ERC passes with zero errors and every net is routed. Run the Fusion DRC against your fab's rules before ordering. Circuit description, design rules, net list, assembly and bring-up tests are in [`docs/dokumentasi-pcb-induk-rev4.pdf`](docs/dokumentasi-pcb-induk-rev4.pdf).
 
 ## Repository layout
 
 ```
 cad/        Fusion 360 model (.f3d), STEP export, front plate template (PDF + DXF), model scripts
 stl/        Ten printable parts, already oriented for printing
-pcb/        Schematic (.sch), board (.brd), Gerber zip, architecture sheet, generator scripts
-docs/       Technical document (PDF, Indonesian) and renders
+pcb/        Schematic (.sch), board (.brd), Gerber zip, generator scripts
+docs/       Technical documents for the robot and the main board (PDF, Indonesian), renders
 ```
 
 ## Building one

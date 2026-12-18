@@ -1,0 +1,19 @@
+# OS / editor
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Fusion / EAGLE backups
+*.b#*
+*.s#*
+*.f3d.bak
+*~lock*
+
+# Firmware build output (future)
+.pio/
+build/
